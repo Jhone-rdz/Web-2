@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-theme="light">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Perfis</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+  <header>
+    <h1>Perfis</h1>
+    <button onclick="toggleTema()">🌙 Modo Escuro</button>
+  </header>
+
+  <div id="overlay" onclick="fechar()"></div>
+
+  <main>
+
+    <!-- CARD 1 -->
+    <div class="card" onclick="expandir(this)">
+      <div class="topo" style="--cor:#3d6ff8">
+        <div class="avatar-wrap">
+          <img src="https://i.pravatar.cc/150?img=1" alt="Avatar Ana">
+          <button class="troca-foto" onclick="trocarFoto(this);event.stopPropagation()">📷</button>
+        </div>
+      </div>
+      <div class="corpo">
+        <h2>Ana Souza</h2>
+        <span class="cargo">Designer UX</span>
+        <p>Apaixonada por interfaces simples e acessíveis. Fã de café e boas ideias.</p>
+        <ul>
+          <li>Figma</li>
+          <li>CSS</li>
+          <li>Pesquisa UX</li>
+        </ul>
+        <div class="contadores">
+          <div><strong class="num-seg">1240</strong><small>Seguidores</small></div>
+          <div><strong>320</strong><small>Seguindo</small></div>
+        </div>
+        <div class="botoes" onclick="event.stopPropagation()">
+          <button class="btn-seguir" onclick="seguir(this)">➕ Seguir</button>
+          <button class="btn-cor" onclick="mudarCor(this)">🎨 Cor</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- CARD 2 -->
+    <div class="card" onclick="expandir(this)">
+      <div class="topo" style="--cor:#10b97a">
+        <div class="avatar-wrap">
+          <img src="https://i.pravatar.cc/150?img=3" alt="Avatar Carlos">
+          <button class="troca-foto" onclick="trocarFoto(this);event.stopPropagation()">📷</button>
+        </div>
+      </div>
+      <div class="corpo">
+        <h2>Carlos Lima</h2>
+        <span class="cargo">Dev Front-end</span>
+        <p>Transformo designs em código. JavaScript é meu segundo idioma.</p>
+        <ul>
+          <li>HTML</li>
+          <li>JavaScript</li>
+          <li>React</li>
+        </ul>
+        <div class="contadores">
+          <div><strong class="num-seg">870</strong><small>Seguidores</small></div>
+          <div><strong>210</strong><small>Seguindo</small></div>
+        </div>
+        <div class="botoes" onclick="event.stopPropagation()">
+          <button class="btn-seguir" onclick="seguir(this)">➕ Seguir</button>
+          <button class="btn-cor" onclick="mudarCor(this)">🎨 Cor</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- CARD 3 -->
+    <div class="card" onclick="expandir(this)">
+      <div class="topo" style="--cor:#e84393">
+        <div class="avatar-wrap">
+          <img src="https://i.pravatar.cc/150?img=5" alt="Avatar Beatriz">
+          <button class="troca-foto" onclick="trocarFoto(this);event.stopPropagation()">📷</button>
+        </div>
+      </div>
+      <div class="corpo">
+        <h2>Beatriz Ramos</h2>
+        <span class="cargo">Product Manager</span>
+        <p>Conecto times e estratégias para entregar produtos que as pessoas amam.</p>
+        <ul>
+          <li>Agile</li>
+          <li>OKR</li>
+          <li>Dados</li>
+        </ul>
+        <div class="contadores">
+          <div><strong class="num-seg">2100</strong><small>Seguidores</small></div>
+          <div><strong>480</strong><small>Seguindo</small></div>
+        </div>
+        <div class="botoes" onclick="event.stopPropagation()">
+          <button class="btn-seguir" onclick="seguir(this)">➕ Seguir</button>
+          <button class="btn-cor" onclick="mudarCor(this)">🎨 Cor</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- CARD 4 -->
+    <div class="card" onclick="expandir(this)">
+      <div class="topo" style="--cor:#f59e0b">
+        <div class="avatar-wrap">
+          <img src="https://i.pravatar.cc/150?img=7" alt="Avatar Diego">
+          <button class="troca-foto" onclick="trocarFoto(this);event.stopPropagation()">📷</button>
+        </div>
+      </div>
+      <div class="corpo">
+        <h2>Diego Martins</h2>
+        <span class="cargo">Dev Back-end</span>
+        <p>Arquiteto de APIs e bancos de dados. Python e café no sangue.</p>
+        <ul>
+          <li>Python</li>
+          <li>SQL</li>
+          <li>Docker</li>
+        </ul>
+        <div class="contadores">
+          <div><strong class="num-seg">640</strong><small>Seguidores</small></div>
+          <div><strong>150</strong><small>Seguindo</small></div>
+        </div>
+        <div class="botoes" onclick="event.stopPropagation()">
+          <button class="btn-seguir" onclick="seguir(this)">➕ Seguir</button>
+          <button class="btn-cor" onclick="mudarCor(this)">🎨 Cor</button>
+        </div>
+      </div>
+    </div>
+
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
